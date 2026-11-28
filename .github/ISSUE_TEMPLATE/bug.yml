@@ -1,0 +1,52 @@
+name: Bug report
+description: Report something that did not work as expected in Tot.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before opening a report. This issue is public. Remove credentials, pairing links, and private project details from your report and attachments.
+  - type: dropdown
+    id: client
+    attributes:
+      label: Where did you see the bug?
+      options:
+        - macOS app
+        - Linux app
+        - iPhone app
+        - Web browser
+        - Tot host
+        - Not sure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Tot version and environment
+      description: Include the Tot version, your OS version, and the host version if it differs. For iPhone, include the app build number if known. Say if you cannot find a version.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the actions in order. Mention if it happens only sometimes or if you cannot reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead?
+      description: Include the exact error message if it can be shared safely.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Screenshots or log excerpts
+      description: If useful, attach a redacted screenshot or paste a short redacted excerpt. Do not attach full logs or configuration files.

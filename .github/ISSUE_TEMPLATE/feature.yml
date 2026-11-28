@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest a change that would help you get work done in Tot.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Search existing issues before opening a request. Keep examples free of private project details. This issue is public.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the task and what makes it difficult in Tot today.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: What would help?
+      description: Describe the result you want. You can include an idea for how it might work.
+    validations:
+      required: true
+  - type: textarea
+    id: workaround
+    attributes:
+      label: How do you do it today?
+      description: Share any workaround, how often you need it, or a concrete example.
